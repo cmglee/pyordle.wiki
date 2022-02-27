@@ -1,3 +1,5 @@
+# Learn Python with Pyordle<wbr />_!_
+
 Pyordle is a Python 3 implementation of [a popular online word game in 2022](http://nytimes.com/games/wordle). It is primarily for teaching Python basics and is thus not of sufficient professional code quality. The basic version is text-only; enhancements include a graphical user interface, and a solver to solve similar puzzles.
 
 # Links
