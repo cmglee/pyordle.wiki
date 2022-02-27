@@ -36,6 +36,8 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
   * Python 2 vs 3 (print, input, strings, /, names of things etc)
 * set up Python
 
+<img align="right" width="320" title="Game mode" alt="Pyordle on Notepad++ NppExec" src="https://user-images.githubusercontent.com/100518508/155897984-70ca348f-f72b-4f21-9875-0cdd7dfba1a1.png" />
+
 ### Basics
 
 * print
@@ -51,13 +53,16 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * shortcut operators (e.g. +=)
 * input vs raw_input
 * .format vs %
-* multiline commands (\)
+* multiline commands (\\)
 * multicommand lines (;)
 * comments
 * indentation
 * functions
+  * default parameters
   * return
   * global
+
+<img align="right" width="320" title="Hint mode" alt="Pyordle in hint mode on Linux" src="https://user-images.githubusercontent.com/100518508/155899990-4b549f86-e72d-464f-8704-06e6235d671c.png" />
 
 ### Simple datatypes
 
@@ -70,6 +75,11 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * join
 * extracting elements
   * reversing a list
+
+### Handling local files
+
+* reading files
+* writing files
 
 ### Flow control
 
@@ -86,12 +96,12 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * extracting characters
 * lower, upper
 
-### I/O
+### More I/O
 
-* reading files
-* writing files
 * command-line params
 * Web access
+
+<img align="right" width="320" title="Solver mode" alt="Pyordle in solver mode on Linux" src="https://user-images.githubusercontent.com/100518508/155899991-fd06a622-ab23-498c-bc75-64a84008b9c9.png" />
 
 ### More advanced stuff
 
