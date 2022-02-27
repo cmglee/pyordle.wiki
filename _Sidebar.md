@@ -1,0 +1,1 @@
+<img width="320" alt="Pyordle on Pydroid 3" src="https://user-images.githubusercontent.com/100518508/155896707-1249f0ad-e4dc-4a37-b2e9-e987c81989b1.png" /><br /><img width="320" alt="Pyordle on Notepad++ NppExec" src="https://user-images.githubusercontent.com/100518508/155897984-70ca348f-f72b-4f21-9875-0cdd7dfba1a1.png" />
