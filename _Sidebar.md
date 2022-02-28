@@ -1,6 +1,6 @@
 ### [Solution template](https://raw.githubusercontent.com/cmglee/pyordle/main/pyordle_step_0.py)
 
-The file above contains an outline of the text-only game. Comments marked **TODO:** and **...** are to be completed by the learner.
+The "Solution template" link above gives an outline of the text-only game. Comments marked **TODO:** and **...** are to be completed by the learner.
 
 In exercise 1,
 * try to understand the workflow
