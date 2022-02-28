@@ -42,11 +42,14 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 * print
 * simple variables
+  * naming conventions
   * int
   * float
   * boolean
-  * string
+* strings
   * multiline strings
+  * extracting characters
+  * lower, upper
 * operators
   * precedence
   * /
@@ -62,12 +65,15 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
   * return
   * global
 
+``` Exercise 1: Have a go at exercise 1 in the sidebar! ```
+
 <img align="right" width="320" title="Hint mode" alt="Pyordle in hint mode on Linux" src="https://user-images.githubusercontent.com/100518508/155899990-4b549f86-e72d-464f-8704-06e6235d671c.png" />
 
-### Simple datatypes
+### Simple multi-element datatypes
 
 * list
 * tuple
+* set
 * dict
 * list comprehension
 * len
@@ -81,6 +87,8 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * reading files
 * writing files
 
+``` Exercise 2: Read word lists into sets ```
+
 ### Flow control
 
 * if ... elif ... else
@@ -91,10 +99,7 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * break
 * continue
 
-### Simple string manipulation
-
-* extracting characters
-* lower, upper
+``` Exercise 3: Input valid guesses ```
 
 ### More I/O
 
@@ -103,10 +108,14 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 <img align="right" width="320" title="Solver mode" alt="Pyordle in solver mode on Linux" src="https://user-images.githubusercontent.com/100518508/155899991-fd06a622-ab23-498c-bc75-64a84008b9c9.png" />
 
+``` Exercise 4: Think up an algorithm to evaluate players' guesses ```
+
 ### More advanced stuff
 
 * sorted
 * lambda
+
+``` Exercise 5: Display the results and end-game messages ```
 
 ## Not covered
 
