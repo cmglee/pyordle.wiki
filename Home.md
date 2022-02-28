@@ -28,7 +28,7 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 * about me
 * about this course
-* about us
+* tell us your
   * name
   * programming experience
   * what you hope to get from this course
@@ -43,21 +43,21 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 * print
 * simple variables
   * naming conventions
-  * int
-  * float
-  * boolean
+  * **int**
+  * **float**
+  * **bool**
 * strings
   * multiline strings
   * extracting characters
-  * lower, upper
+  * **lower**, **upper**
 * operators
   * precedence
-  * /
-* shortcut operators (e.g. +=)
-* input vs raw_input
-* .format vs %
-* multiline commands (\\)
-* multicommand lines (;)
+  * **/**
+* shortcut operators (e.g. **+=**)
+* **input** vs **raw_input**
+* **.format** vs **%**
+* multiline commands (**\\**)
+* multicommand lines (**;**)
 * comments
 * indentation
 * functions
@@ -71,14 +71,14 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 ### Simple multi-element datatypes
 
-* list
-* tuple
-* set
-* dict
+* **list**
+* **tuple**
+* **set**
+* **dict**
 * list comprehension
-* len
-* range
-* join
+* **len**
+* **range**
+* **join**
 * extracting elements
   * reversing a list
 
@@ -91,19 +91,19 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 ### Flow control
 
-* if ... elif ... else
-* while
-* for
-  * enumerate
-  * items, keys, values
-* break
-* continue
+* **if**, **elif**, **else**
+* **while**
+* **for**
+  * **enumerate**
+  * **items**, **keys**, **values**
+* **break**
+* **continue**
 
 ``` Exercise 3: Input valid guesses ```
 
 ### More I/O
 
-* command-line params
+* command-line parameters
 * Web access
 
 <img align="right" width="320" title="Solver mode" alt="Pyordle in solver mode on Linux" src="https://user-images.githubusercontent.com/100518508/155899991-fd06a622-ab23-498c-bc75-64a84008b9c9.png" />
@@ -112,14 +112,14 @@ Pyordle is a Python 3 implementation of [a popular online word game in 2022](htt
 
 ### More advanced stuff
 
-* sorted
-* lambda
+* **sorted**
+* **lambda**
 
 ``` Exercise 5: Display the results and end-game messages ```
 
 ## Not covered
 
-* object-oriented (class)
+* object-oriented (**class**)
 * exceptions
 * multithreading
 * regular expressions
